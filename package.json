@@ -1,0 +1,24 @@
+{
+  "name": "valibot-vs-zod-mini",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "esbuild": "^0.27.1",
+    "valibot": "^1.2.0",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-terser": "^0.4.4",
+    "picocolors": "^1.1.1",
+    "rollup": "^4.53.3"
+  }
+}
