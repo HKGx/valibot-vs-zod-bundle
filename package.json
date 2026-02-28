@@ -19,6 +19,6 @@
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-terser": "^0.4.4",
     "picocolors": "^1.1.1",
-    "rollup": "^4.53.3"
+    "rollup": "^4.59.0"
   }
 }
